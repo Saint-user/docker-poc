@@ -1,0 +1,12 @@
+services:
+  nginx:
+    image: nginx
+    container_name: nginx-test
+    ports:
+      - "8080:80"
+
+  redis:
+    image: redis
+    container_name: redis-test
+    ports:
+      - "6379:6379"
